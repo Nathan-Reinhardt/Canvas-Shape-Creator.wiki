@@ -1,1 +1,1 @@
-![[https://github.com/Ticonderago/Javascript-Project/blob/master/images/wireframe.png]]
+[[https://github.com/Ticonderago/Javascript-Project/blob/master/images/wireframe.png]]
