@@ -19,6 +19,6 @@ Goals for the day:
 * Polish the app
 * Push to heroku
 
-**Bonus Features** :
+**Bonus Features:**
 * Able to save what is drawn on the canvas.
 * Add different properties to lines drawn on the canvas.
