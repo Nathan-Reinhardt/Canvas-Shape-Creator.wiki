@@ -1,1 +1,1 @@
-![](images/wireframe.png)
+<img src="https://whimsical.com/PKNfB6EgvX5QEMFHH5Pezt" />
