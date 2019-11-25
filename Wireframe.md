@@ -1,1 +1,1 @@
-<img src="https://whimsical.com/PKNfB6EgvX5QEMFHH5Pezt" />
+![](https://whimsical.com/PKNfB6EgvX5QEMFHH5Pezt)
