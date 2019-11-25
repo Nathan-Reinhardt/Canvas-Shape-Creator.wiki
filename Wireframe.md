@@ -1,1 +1,1 @@
-![](https://whimsical.com/PKNfB6EgvX5QEMFHH5Pezt)
+![https://github.com/Ticonderago/Javascript-Project/blob/master/images/wireframe.png]
